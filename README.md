@@ -7,6 +7,8 @@ Separa a música em faixas com IA, você toca junto com metrônomo e grava o seu
 👉 **Baixar:** https://prismastrings.com
 (ou direto: [PrismaStrings-Setup.exe](https://github.com/PrismaStrings/prisma-strings/releases/latest/download/PrismaStrings-Setup.exe))
 
+🍎 **Mac** (M1 ou mais novo, versão de teste): [baixar aqui](https://github.com/PrismaStrings/prisma-strings-mac/releases/latest)
+
 ![Prisma Strings](principal.jpg)
 
 ## O que ele faz
